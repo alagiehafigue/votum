@@ -33,7 +33,7 @@ function NewIdeaPage() {
         description,
         tags: tags
           .split(",")
-          .map(() => tags.trim())
+          .map((tag) => tag.trim())
           .filter((tag) => tag !== ""),
       });
     } catch (error) {
