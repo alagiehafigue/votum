@@ -4,8 +4,6 @@ A full-stack platform for sharing, browsing and refining startup ideas and side 
 
 This repository is the **React frontend**. The REST API lives in [votum-api](https://github.com/alagiehafigue/votum-api).
 
-> The app is branded **IdeaDrop** in the interface.
-
 ## Features
 
 - Browse all ideas, or see the three latest on the home page
