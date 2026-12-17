@@ -21,7 +21,7 @@ export const Route = createRootRouteWithContext<RouterContext>()({
           "Share, explore and build on the best startup ideas and side hustles",
       },
       {
-        title: "IdeaDrop - Your Idea Hub",
+        title: "Votum - Your Idea Hub",
       },
     ],
   }),
