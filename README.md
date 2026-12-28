@@ -114,8 +114,8 @@ An idea has a `title`, `summary`, `description` and a list of `tags`, plus autom
 
 ## Roadmap
 
-- [ ] Send the access token with every request from the frontend
-- [ ] Link each idea to its author and allow only the owner to edit or delete it
+- [x] Send the access token with every request from the frontend
+- [x] Link each idea to its author and allow only the owner to edit or delete it
 - [ ] Add voting on ideas
 - [ ] Add search and tag filtering
 - [ ] Add component tests with Vitest and Testing Library
